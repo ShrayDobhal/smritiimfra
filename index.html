@@ -6,16 +6,16 @@
 <title>Smriti Infrastructure | Construction and Finishing Contractor in Patna</title>
 <meta name="description" content="Smriti Infrastructure is a Patna based contractor for building completion, finishing, civil construction and renovation in Bihar. CIN U45403BR2017PTC035487.">
 <meta name="theme-color" content="#0D0E10">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0E10'/%3E%3Crect x='44' y='44' width='20' height='20' fill='%23FF5A1F'/%3E%3Ctext x='30' y='45' font-family='Arial Narrow,Arial,sans-serif' font-weight='bold' font-size='42' text-anchor='middle' fill='%23F1EDE4'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0E10'/%3E%3Crect x='44' y='44' width='20' height='20' fill='%23FF5A1F'/%3E%3Ctext x='30' y='45' font-family='Georgia,serif' font-style='italic' font-size='40' text-anchor='middle' fill='%23F1EDE4'%3ES%3C/text%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600..900&family=Fraunces:opsz,wght@9..144,300..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600..900&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
 <style>
 /* =========================================================
    Smriti Infrastructure
-   Type: Big Shoulders Display (headlines and accents), Fraunces (long paragraphs),
+   Type: Big Shoulders Display (headlines), Fraunces italic (accents),
          Instrument Sans (text), IBM Plex Mono (labels)
    ========================================================= */
 :root{
@@ -79,7 +79,7 @@ address{font-style:normal}
 
 .sec{padding:clamp(88px,11vw,180px) var(--pad)}
 .sec-head h2,.cta h2,.projects__head h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(42px,6.9vw,128px);line-height:.9;letter-spacing:-.012em;margin-top:20px;max-width:12em}
-h2 em,.hero__title em{font-style:normal;color:var(--acc)}
+h2 em,.hero__title em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:uppercase;letter-spacing:-.02em;font-size:.7em;color:var(--acc)}
 
 /* ---------- motion primitives ---------- */
 .js .reveal{opacity:0;transform:translateY(30px);transition:opacity 1s var(--ease) var(--d,0s),transform 1s var(--ease) var(--d,0s)}
@@ -134,12 +134,13 @@ h2 em,.hero__title em{font-style:normal;color:var(--acc)}
 .nav.is-solid{background:rgba(241,237,228,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 .nav.is-solid.on-dark{background:rgba(13,14,16,.72);border-color:var(--line-inv)}
 .nav.is-hidden{transform:translateY(-101%)}
-.brand{display:flex;align-items:center;gap:12px;margin-right:auto;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:22px;line-height:1;letter-spacing:.02em}
-.brand__mark{position:relative;width:36px;height:36px;display:grid;place-items:center;border:1px solid currentColor;font-size:24px;line-height:1;transition:transform .6s var(--ease),background .4s,color .4s}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;font-family:var(--serif);font-size:16px;text-transform:uppercase;letter-spacing:.05em}
+.brand__mark{position:relative;width:36px;height:36px;display:grid;place-items:center;border:1px solid currentColor;font-style:italic;font-size:22px;line-height:1;transition:transform .6s var(--ease),background .4s,color .4s}
 .brand__mark::after{content:"";position:absolute;right:-4px;bottom:-4px;width:9px;height:9px;background:var(--accent);transition:transform .6s var(--ease)}
 .brand:hover .brand__mark{transform:rotate(-90deg)}
 .brand:hover .brand__mark::after{transform:scale(1.6)}
-.brand em{font-style:normal;color:var(--accent)}
+.brand em{font-style:italic}
+.brand__name{white-space:nowrap}
 .nav__links{display:flex;gap:30px;font-size:14.5px;font-weight:500}
 .nav__links a{position:relative;display:block;overflow:hidden;line-height:1.5}
 .nav__links a span{display:block;transition:transform .5s var(--ease)}
@@ -203,9 +204,9 @@ h2 em,.hero__title em{font-style:normal;color:var(--acc)}
 .mq__row{display:flex;width:max-content;white-space:nowrap;will-change:transform;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(44px,7.6vw,128px);line-height:1.04}
 .mq__row span{display:inline-flex;align-items:center;gap:.3em;padding-right:.3em;transition:color .3s,-webkit-text-stroke-color .3s}
 .mq__row span::after{content:"";width:.2em;height:.2em;background:var(--accent);transform:rotate(45deg)}
-.mq__row em{font-style:normal;color:var(--accent-d)}
+.mq__row em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:uppercase;letter-spacing:-.02em;font-size:.72em;color:var(--accent-d)}
 .mq__row--out span{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
-.mq__row--out em{color:transparent;-webkit-text-stroke:1.5px var(--accent-d)}
+.mq__row--out em{color:transparent;-webkit-text-stroke:1px var(--accent-d)}
 .mq__row span:hover{color:var(--accent-d);-webkit-text-stroke-color:var(--accent-d)}
 
 /* ---------- about ---------- */
@@ -347,19 +348,18 @@ h2 em,.hero__title em{font-style:normal;color:var(--acc)}
 
 /* ---------- leadership ---------- */
 .lead{background:var(--paper-2)}
-.lead__grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(36px,6vw,110px);margin-top:clamp(48px,7vw,110px);align-items:start}
-.note p:not(.note__sign){font-family:var(--serif);font-weight:300;font-size:clamp(21px,2.1vw,33px);line-height:1.3;letter-spacing:-.018em;margin-top:26px}
-.note__sign{margin-top:28px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:22px;line-height:1.1;letter-spacing:.01em}
+.lead__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,6vw,110px);align-items:end}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .tile{perspective:900px}
-.tile__in{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:3/4;background:var(--ink);color:var(--paper);padding:20px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .5s var(--ease),color .4s;will-change:transform}
-.tile__in::before{content:"";position:absolute;left:var(--x,50%);top:var(--y,110%);width:0;padding-bottom:0;border-radius:50%;background:var(--accent);transform:translate(-50%,-50%);transition:width .75s var(--ease),padding-bottom .75s var(--ease);z-index:-1}
-.tile:hover .tile__in{color:var(--ink)}
-.tile:hover .tile__in::before{width:300%;padding-bottom:300%}
-.tile__role{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
-.tile__mono{align-self:center;font-family:var(--display);font-weight:900;font-size:clamp(100px,12vw,210px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--paper);transition:color .4s,-webkit-text-stroke-color .4s,transform .8s var(--ease)}
-.tile:hover .tile__mono{color:var(--ink);-webkit-text-stroke-color:var(--ink);transform:scale(1.08) rotate(-5deg)}
-.tile h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(22px,2.1vw,34px);line-height:.95}
+.tile__in{position:relative;overflow:hidden;aspect-ratio:3/4;background:var(--ink);color:var(--paper);transition:transform .5s var(--ease);will-change:transform}
+.tile__in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85);transition:scale 1.2s var(--ease),filter .6s}
+.tile:hover .tile__in img{scale:1.06;filter:saturate(1.05)}
+.tile__in::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,transparent 52%,rgba(13,14,16,.9));pointer-events:none}
+.tile__in::after{content:"";position:absolute;left:0;right:0;bottom:0;z-index:2;height:5px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.tile:hover .tile__in::after{transform:scaleX(1)}
+.tile__cap{position:absolute;left:18px;right:18px;bottom:20px;z-index:2}
+.tile__role{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.tile h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(22px,2.1vw,34px);line-height:.95;margin-top:6px}
 
 /* ---------- credentials ---------- */
 .cred__grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(32px,5.5vw,100px);margin-top:clamp(48px,7vw,110px);align-items:start}
@@ -385,13 +385,6 @@ h2 em,.hero__title em{font-style:normal;color:var(--acc)}
 .cred__side{display:grid;gap:clamp(32px,4vw,52px)}
 .cred__side h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.5vw,40px);line-height:.95;margin-bottom:16px}
 .cred__side p{color:#34373B;margin-bottom:18px}
-.ticks li{position:relative;padding:15px 0;border-bottom:1px solid var(--line);font-size:15.5px;transition:padding-left .45s var(--ease)}
-.ticks li:first-child{border-top:1px solid var(--line)}
-.ticks li::before{content:"";position:absolute;left:0;top:23px;width:8px;height:8px;background:var(--accent);transform:scale(0) rotate(45deg);transition:transform .45s var(--ease)}
-.ticks li:hover{padding-left:24px}
-.ticks li:hover::before{transform:scale(1) rotate(45deg)}
-.ticks b{display:block;font-weight:600;font-size:16.5px}
-.ticks span{color:#34373B}
 
 /* ---------- cta ---------- */
 .cta{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(22px,3vw,44px);text-align:center;padding:130px var(--pad);overflow:hidden}
@@ -444,7 +437,7 @@ h2 em,.hero__title em{font-style:normal;color:var(--acc)}
 .foot__top p:not(.foot__lede){color:rgba(241,237,228,.8);max-width:20em}
 .foot__word{margin:clamp(48px,7vw,100px) 0 clamp(14px,1.6vw,24px);font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:11vw;line-height:.86;white-space:nowrap;overflow:hidden;padding:.06em 0 .12em}
 .foot__word>span{display:block}
-.foot__word em{font-style:normal;color:var(--accent)}
+.foot__word em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:uppercase;letter-spacing:-.02em;font-size:.72em;color:var(--accent)}
 .js .foot__word>span{transform:translateY(110%);transition:transform 1.4s var(--ease)}
 .js .foot__word.in>span{transform:none}
 .lt{display:inline-block;transition:transform .5s var(--ease),color .3s}
@@ -485,6 +478,7 @@ b .lt:hover{color:var(--accent)}
 }
 @media (max-width:720px){
   body{font-size:16px}
+  .brand{font-size:13px;letter-spacing:.03em;gap:10px}
   .hero{padding-top:96px}
   .hero__shade{background:linear-gradient(180deg,rgba(13,14,16,.62) 0%,rgba(13,14,16,.5) 40%,rgba(13,14,16,.93) 100%)}
   .facts{grid-template-columns:1fr 1fr}
@@ -499,7 +493,7 @@ b .lt:hover{color:var(--accent)}
   .svc__inner p{padding-bottom:18px}
   .step{padding:44px 0}
   .tiles{gap:10px}
-  .tile__in{padding:14px}
+  .tile__cap{left:12px;right:12px;bottom:14px}
   .sheet__row{grid-template-columns:1fr}
   .sheet__row dt{border-right:0;padding:14px 18px 0;line-height:1.4}
   .sheet__row:hover dt{padding-left:18px}
@@ -578,7 +572,7 @@ b .lt:hover{color:var(--accent)}
       <span class="line" aria-hidden="true"><span data-chars>the</span> <em data-chars>final coat</em></span>
     </h1>
     <div class="hero__row">
-      <p class="hero__lede reveal" style="--d:.7s">Smriti Infrastructure builds, finishes and renovates buildings in Bihar. We have worked out of Patna since 2017, for owners who want one contractor answerable from the first slab to the day of handover.</p>
+      <p class="hero__lede reveal" style="--d:.7s">We build, finish and renovate buildings in Bihar. Working out of Patna since 2017.</p>
       <div class="hero__cta reveal" style="--d:.82s">
         <a class="btn btn--accent magnetic" href="#contact"><span>Request a quote</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
         <a class="btn btn--ghost magnetic" href="#projects"><span>See the work</span></a>
@@ -619,19 +613,17 @@ b .lt:hover{color:var(--accent)}
       </svg>
     </div>
     <div class="about__text">
-      <p class="statement" id="statement">Smriti Infrastructure has worked out of Patna since August 2017. We build, we finish and we repair, and we stay on the job until the keys change hands. Most of our work is the part of a building people actually touch, the floors, walls, glass and fittings, so we treat the last ten percent as seriously as the first.</p>
+      <p class="statement" id="statement">Working out of Patna since August 2017. We build, we finish and we repair, and we stay on the job until the keys change hands.</p>
       <div class="pair">
         <article class="pair__item reveal">
           <span class="pair__k" aria-hidden="true">A</span>
           <p class="tag">Mission</p>
-          <h3>Do the work the drawing asks for, on the date we agreed</h3>
-          <p>Quality execution, timely delivery and a safe site are not three separate promises. They come from the same habit of planning the job properly before the first labourer arrives.</p>
+          <h3>Quality work, delivered on the agreed date, on a safe site</h3>
         </article>
         <article class="pair__item reveal" style="--d:.12s">
           <span class="pair__k" aria-hidden="true">B</span>
           <p class="tag">Vision</p>
-          <h3>To be the contractor Bihar calls first because the last job held up</h3>
-          <p>The state is building homes, campuses and commercial space quickly. We want to bring modern construction practice to that work and leave behind buildings that age well.</p>
+          <h3>To be the contractor Bihar calls first</h3>
         </article>
       </div>
     </div>
@@ -661,7 +653,7 @@ b .lt:hover{color:var(--accent)}
       </button>
       <div class="svc__panel"><div class="svc__inner">
         <figure class="svc__pic"><img src="https://images.unsplash.com/photo-1697967464378-1498c293e1aa?auto=format&fit=crop&w=900&q=72" alt="Room being finished, with a ladder and paint buckets" loading="lazy"></figure>
-        <p>This is the core of the company. We take a bare structure and hand back a building that is ready to use, with the electrical and plumbing work coordinated behind the finishes instead of cut in afterwards.</p>
+        <p>From bare structure to a building that is ready to use.</p>
         <ul>
           <li>Interior and exterior finishing</li>
           <li>Flooring and tiling</li>
@@ -682,7 +674,7 @@ b .lt:hover{color:var(--accent)}
       </button>
       <div class="svc__panel"><div class="svc__inner">
         <figure class="svc__pic"><img src="https://images.unsplash.com/photo-1720278516199-55256b5040ef?auto=format&fit=crop&w=900&q=72" alt="Large concrete building under construction" loading="lazy"></figure>
-        <p>Ground up construction for private owners, developers and institutions. We handle the structure and the site around it, so the building and its boundary are finished together.</p>
+        <p>Ground up construction for owners, developers and institutions.</p>
         <ul>
           <li>Residential complexes</li>
           <li>Commercial buildings</li>
@@ -702,7 +694,7 @@ b .lt:hover{color:var(--accent)}
       </button>
       <div class="svc__panel"><div class="svc__inner">
         <figure class="svc__pic"><img src="https://images.unsplash.com/photo-1636362556682-11231883c01c?auto=format&fit=crop&w=900&q=72" alt="Building wrapped in scaffolding during renovation" loading="lazy"></figure>
-        <p>Older buildings need a different kind of care. We strengthen what is tired, modernise what is dated, and can stay on under a maintenance contract once the work is done.</p>
+        <p>Strengthening and modernising existing buildings.</p>
         <ul>
           <li>Structural upgrades</li>
           <li>Modernisation of existing facilities</li>
@@ -727,11 +719,11 @@ b .lt:hover{color:var(--accent)}
       <div class="proc__meter"><span>Build progress</span><div class="proc__bar"><i></i></div><b id="buildPct">0%</b></div>
     </div>
     <ol class="proc__steps" id="steps">
-      <li class="step"><span class="step__no">01</span><div><h3>Site visit</h3><p>We walk the site, take our own measurements and note what the drawings leave out.</p></div></li>
-      <li class="step"><span class="step__no">02</span><div><h3>Estimate and schedule</h3><p>You get an itemised estimate and a dated schedule before any work begins.</p></div></li>
-      <li class="step"><span class="step__no">03</span><div><h3>Structure and services</h3><p>Civil work goes up with electrical and plumbing routes planned in, not chased in later.</p></div></li>
-      <li class="step"><span class="step__no">04</span><div><h3>Finishing</h3><p>Plaster, flooring, paint and glazing, checked room by room against a snag list.</p></div></li>
-      <li class="step"><span class="step__no">05</span><div><h3>Handover</h3><p>A final walkthrough with you, snags closed, and documents handed over with the keys.</p></div></li>
+      <li class="step"><span class="step__no">01</span><div><h3>Site visit</h3><p>We measure the site ourselves.</p></div></li>
+      <li class="step"><span class="step__no">02</span><div><h3>Estimate and schedule</h3><p>Itemised estimate and dated schedule.</p></div></li>
+      <li class="step"><span class="step__no">03</span><div><h3>Structure and services</h3><p>Civil work with electrical and plumbing planned in.</p></div></li>
+      <li class="step"><span class="step__no">04</span><div><h3>Finishing</h3><p>Plaster, flooring, paint and glazing.</p></div></li>
+      <li class="step"><span class="step__no">05</span><div><h3>Handover</h3><p>Final walkthrough, snags closed, keys handed over.</p></div></li>
     </ol>
   </div>
 </section>
@@ -756,7 +748,7 @@ b .lt:hover{color:var(--accent)}
     <!-- Cards are generated from the PROJECTS list at the top of the script -->
     <div class="track" id="track" data-cursor="Scroll"></div>
     <div class="projects__foot">
-      <p class="projects__note">Sample entries with stock photographs, shown until real site photos and project details are supplied.</p>
+      <p class="projects__note">Sample entries with stock photographs.</p>
       <div class="projects__bar" aria-hidden="true"><i id="pBar"></i></div>
     </div>
   </div>
@@ -764,29 +756,22 @@ b .lt:hover{color:var(--accent)}
 
 <!-- ============ LEADERSHIP ============ -->
 <section class="sec lead" id="leadership">
-  <header class="sec-head">
-    <p class="tag reveal"><span>05</span><i data-scramble>Leadership</i></p>
-    <h2 data-split>The people who <em>sign off</em></h2>
-  </header>
   <div class="lead__grid">
-    <div class="note reveal">
-      <h3 class="tag">A note from the directors</h3>
-      <p>We started Smriti Infrastructure in 2017 with one rule, which was to take on only the work we could supervise ourselves. Bihar is building quickly, and owners need a contractor who answers the phone, turns up on site and finishes what was started. That is the company we set out to run, and it is how we intend to grow it.</p>
-      <p class="note__sign">Pawan Kumar Jaiswal and Priyanka Jaiswal</p>
-    </div>
+    <header class="sec-head">
+      <p class="tag reveal"><span>05</span><i data-scramble>Leadership</i></p>
+      <h2 data-split>The people who <em>sign off</em></h2>
+    </header>
     <div class="tiles">
       <article class="tile reveal" data-tilt>
         <div class="tile__in">
-          <span class="tile__role">Director</span>
-          <span class="tile__mono" aria-hidden="true">PK</span>
-          <h3>Pawan Kumar Jaiswal</h3>
+          <img src="photos/director-1.jpg" alt="Pawan Kumar Jaiswal, Director" loading="lazy" style="object-position:60% 30%">
+          <div class="tile__cap"><span class="tile__role">Director</span><h3>Pawan Kumar Jaiswal</h3></div>
         </div>
       </article>
       <article class="tile reveal" data-tilt style="--d:.12s">
         <div class="tile__in">
-          <span class="tile__role">Director</span>
-          <span class="tile__mono" aria-hidden="true">PJ</span>
-          <h3>Priyanka Jaiswal</h3>
+          <img src="photos/director-2.jpg" alt="Priyanka Jaiswal, Director" loading="lazy" style="object-position:50% 20%">
+          <div class="tile__cap"><span class="tile__role">Director</span><h3>Priyanka Jaiswal</h3></div>
         </div>
       </article>
     </div>
@@ -809,8 +794,6 @@ b .lt:hover{color:var(--accent)}
         <div class="sheet__row"><dt>Registrar</dt><dd>Registrar of Companies, Patna</dd></div>
         <div class="sheet__row"><dt>Status</dt><dd><span class="status"><i></i>Active</span></dd></div>
         <div class="sheet__row"><dt>Incorporated</dt><dd>August 2017</dd></div>
-        <div class="sheet__row"><dt>Activity</dt><dd>Building completion and finishing</dd></div>
-        <div class="sheet__row"><dt>Directors</dt><dd>Pawan Kumar Jaiswal, Priyanka Jaiswal</dd></div>
         <div class="sheet__row"><dt>Registered office</dt><dd>1A, B Block, Narayan Villa Apartment, East Gandhi Murti, Board Colony, Patna, Bihar 800023</dd></div>
         <!-- Add once the client supplies them:
         <div class="sheet__row"><dt>GSTIN</dt><dd></dd></div>
@@ -826,16 +809,8 @@ b .lt:hover{color:var(--accent)}
     <aside class="cred__side">
       <figure class="frame frame--wide"><img data-par src="https://images.unsplash.com/photo-1741916541462-b7e91bb6d1f1?auto=format&fit=crop&w=1100&q=72" alt="Tower crane above an unfinished building" loading="lazy"></figure>
       <div class="reveal">
-        <h3>Quality and safety on site</h3>
-        <ul class="ticks">
-          <li><b>Samples before bulk work</b><span>Finishes are approved by the client on a sample area first.</span></li>
-          <li><b>Safety gear on every site</b><span>Helmets, harnesses and barricading are part of the job, not an extra.</span></li>
-          <li><b>One accountable supervisor</b><span>Each site has a named person who answers for progress and workmanship.</span></li>
-        </ul>
-      </div>
-      <div class="reveal">
         <h3>Tax and vendor documents</h3>
-        <p>Tax and vendor registration documents are shared with every quotation and tender submission. If your department needs them earlier, ask and we will send them across.</p>
+        <p>Shared with every quotation and tender submission.</p>
         <a class="link" href="#contact">Request documents</a>
       </div>
     </aside>
@@ -909,7 +884,7 @@ b .lt:hover{color:var(--accent)}
 <footer class="foot dark" data-dark>
   <div class="foot__top">
     <div>
-      <p class="foot__lede">Construction, finishing and renovation contractor based in Patna, Bihar.</p>
+      <p class="foot__lede">Construction, finishing and renovation contractor in Patna, Bihar.</p>
     </div>
     <nav aria-label="Footer">
       <h3 class="tag">Sitemap</h3>
